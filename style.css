@@ -1,0 +1,10 @@
+html{
+    background-color: #cfcfcf;
+    font-family: "Outfit", sans-serif;
+}
+
+#todo-desc{
+    display: flex;
+    flex-direction: column;
+    margin-top: 5px;
+}
